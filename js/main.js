@@ -1,4 +1,4 @@
-/* Moves the sky, sends a shooting star now and then, and copies the email address. */
+/* Moves the sky, sends a shooting star now and then, helps the pop-ups with the focus, and copies the email address. */
 (function () {
   "use strict";
 
@@ -69,6 +69,27 @@
   window.addEventListener("scroll", requestSky, { passive: true });
   requestSky();
   planMeteor();
+
+  /* Pop-ups of the interests: the browser opens and closes them, this only keeps the focus in the right place */
+
+  Array.prototype.forEach.call(document.querySelectorAll(".popup"), function (popup) {
+    var box = document.querySelector('.interest[popovertarget="' + popup.id + '"]');
+
+    // The X is the only control of a pop-up: the Tab key must not reach the page behind it.
+    popup.addEventListener("keydown", function (event) {
+      if (event.key === "Tab") {
+        event.preventDefault();
+        popup.querySelector(".popup-close").focus();
+      }
+    });
+
+    // Some browsers do not focus a button when it is pressed, so they do not know where to go back.
+    popup.addEventListener("toggle", function (event) {
+      if (event.newState === "closed" && document.activeElement === document.body) {
+        box.focus({ preventScroll: true });
+      }
+    });
+  });
 
   /* Copy button */
 
