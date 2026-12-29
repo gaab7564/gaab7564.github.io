@@ -1085,6 +1085,11 @@ button.interest:active .plus {
   .interests li:last-child:nth-child(odd) {
     grid-column: auto;
   }
+
+  /* With three columns, the last interest takes the whole row when it is alone in it. */
+  .interests li:last-child:nth-child(3n + 1) {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 1000px) {
