@@ -661,6 +661,11 @@ button.interest:active .plus {
   gap: 12px;
 }
 
+/* With two columns, a last box without a neighbour takes the whole row. */
+.links li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .links a {
   display: grid;
   grid-template-columns: auto 1fr;
