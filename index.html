@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Gab7564</title>
+  <meta name="description" content="Personal website of Gab7564 (he/him): interests, projects and links.">
+  <meta name="theme-color" content="#07080f">
+  <link rel="canonical" href="https://gaab7564.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gab7564">
+  <meta property="og:title" content="Gab7564">
+  <meta property="og:description" content="Interests, projects and links of Gab7564 (he/him).">
+  <meta property="og:url" content="https://gaab7564.github.io/">
+  <meta property="og:image" content="https://gaab7564.github.io/img/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Gab7564's avatar next to the name in pixel letters that dissolve into pink noise, on a starry sky.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/touch-icon.png">
+
+  <link rel="preload" href="/fonts/fixed-6x13.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/fonts/fixed-9x15b.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <!-- Not deferred: it decides whether to show the boot sequence before the page is painted. -->
+  <script src="/js/boot.js"></script>
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Decorative boot log. It stays hidden unless js/boot.js starts it. -->
+  <div class="boot" aria-hidden="true" hidden>
+    <div class="boot-log">
+      <p><b class="ok">OpenRC</b> is starting up<span class="wide"> <b class="host">gaab7564.github.io</b></span></p>
+      <p class="service"><span><b class="ok">*</b> Mounting /proc ...</span> <b class="done">[ <i>ok</i> ]</b></p>
+      <p class="service"><span><b class="ok">*</b> Caching service<span class="wide"> dependencies</span><span class="narrow">s</span> ...</span> <b class="done">[ <i>ok</i> ]</b></p>
+      <p class="service"><span><b class="ok">*</b> Setting hostname<span class="wide"> to gab7564</span> ...</span> <b class="done">[ <i>ok</i> ]</b></p>
+      <p class="service"><span><b class="ok">*</b> Loading starfield ...</span> <b class="done">[ <i>ok</i> ]</b></p>
+      <p class="service"><span><b class="ok">*</b> Starting interests ...</span> <b class="done">[ <i>ok</i> ]</b></p>
+      <p class="service"><span><b class="ok">*</b> Starting projects ...</span> <b class="done">[ <i>ok</i> ]</b></p>
+      <p class="service"><span><b class="ok">*</b> Starting links ...</span> <b class="done">[ <i>ok</i> ]</b></p>
+      <p class="login">gab7564 login: <span class="typed">guest</span></p>
+    </div>
+    <p class="boot-hint">Press any key to skip</p>
+  </div>
+
+  <!-- Decorative sky: js/main.js moves the layers while the page scrolls. -->
+  <div class="sky" aria-hidden="true">
+    <div class="layer nebula" data-speed="0.03"></div>
+    <div class="layer stars-far" data-speed="0.05" data-tile="512"></div>
+    <div class="layer stars-mid" data-speed="0.11" data-tile="920"></div>
+    <div class="layer planet" data-speed="0.16"></div>
+    <div class="layer stars-near" data-speed="0.22" data-tile="1128"></div>
+    <div class="meteor"></div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="avatar">
+        <picture>
+          <source type="image/webp" srcset="/img/avatar-480.webp 480w, /img/avatar-720.webp 720w, /img/avatar-953.webp 953w" sizes="(min-width: 1320px) 424px, (min-width: 1000px) 368px, (min-width: 480px) 404px, 90vw">
+          <img src="/img/avatar-720.jpg" width="953" height="1006" alt="Gab7564's avatar: an anime character with long pink hair, teal eyes with narrow pupils and a dark violet mask over nose and mouth." fetchpriority="high">
+        </picture>
+      </div>
+      <div class="identity">
+        <h1 class="name">
+          <picture>
+            <source media="(min-width: 1200px)" srcset="/img/gab7564-l.png" width="680" height="238">
+            <source media="(min-width: 560px)" srcset="/img/gab7564-m.png" width="488" height="170">
+            <img src="/img/gab7564-s.png" width="296" height="102" alt="Gab7564">
+          </picture>
+        </h1>
+        <p class="pronouns">he/him</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" aria-labelledby="interests">
+      <h2 id="interests"><span>Interests</span></h2>
+      <ul class="interests">
+        <li><img src="/img/icons/linux.svg" width="80" height="80" alt=""><span>Linux</span></li>
+        <li><img src="/img/icons/android.svg" width="80" height="80" alt=""><span>Android</span></li>
+        <li><img src="/img/icons/electronics.svg" width="80" height="80" alt=""><span>Electronics</span></li>
+        <li><img src="/img/icons/anime.svg" width="80" height="80" alt=""><span>Anime</span></li>
+        <li><img src="/img/icons/manga.svg" width="80" height="80" alt=""><span>Manga</span></li>
+        <li><img src="/img/icons/space.svg" width="80" height="80" alt=""><span>Space</span></li>
+        <li><img src="/img/icons/scifi.svg" width="80" height="80" alt=""><span>Science fiction</span></li>
+        <li><img src="/img/icons/science.svg" width="80" height="80" alt=""><span>Science</span></li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="projects">
+      <h2 id="projects"><span>Projects</span></h2>
+      <div class="projects">
+
+        <!-- PROJECT: to add another one, copy from this line to "END OF PROJECT", paste it below and change
+             the picture, the name, the description, the details and the two links. -->
+        <article class="project">
+          <h3>Noise Floor</h3>
+          <img class="project-icon" src="/img/noise-floor.svg" width="104" height="104" alt="">
+          <p class="project-text">A stealth puzzle game with nothing left to chance. You write the plan second by second, then commit to it and watch physics judge it.</p>
+          <dl>
+            <div><dt>Platform</dt><dd>Android</dd></div>
+            <div><dt>Licence</dt><dd>MIT</dd></div>
+          </dl>
+          <p class="project-links">
+            <a class="button main" href="https://github.com/gaab7564/noise-floor/releases/latest" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M5 0h2v6h-2zM2 4h1v1h-1zM9 4h1v1h-1zM2 5h2v1h-2zM8 5h2v1h-2zM3 6h6v1h-6zM4 7h4v1h-4zM5 8h2v1h-2zM0 9h1v2h-1zM11 9h1v2h-1zM0 11h12v1h-12z"/></svg><span>Download<span class="visually-hidden"> Noise Floor (opens in a new tab)</span></span></a>
+            <a class="button" href="https://github.com/gaab7564/noise-floor" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2h1v1h-1zM8 2h1v1h-1zM2 3h2v1h-2zM8 3h2v1h-2zM1 4h2v1h-2zM9 4h2v1h-2zM0 5h2v2h-2zM10 5h2v2h-2zM1 7h2v1h-2zM9 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2zM3 9h1v1h-1zM8 9h1v1h-1z"/></svg><span>Source code<span class="visually-hidden"> of Noise Floor (opens in a new tab)</span></span></a>
+          </p>
+        </article>
+        <!-- END OF PROJECT -->
+
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="links">
+      <h2 id="links"><span>Links</span></h2>
+      <ul class="links">
+        <li><a href="https://github.com/gaab7564" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1h2v7h-2zM9 1h2v4h-2zM7 5h3v1h-3zM6 6h2v1h-2zM4 7h3v1h-3zM1 8h5v1h-5zM1 9h2v3h-2z"/></svg><span class="link-name">GitHub</span> <span class="link-handle">gaab7564</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://discord.com/users/1494742788871295157" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1h10v1h-10zM0 2h12v2h-12zM0 4h2v2h-2zM3 4h2v2h-2zM7 4h2v2h-2zM10 4h2v2h-2zM0 6h12v2h-12zM1 8h10v1h-10zM3 9h3v1h-3zM3 10h2v1h-2zM3 11h1v1h-1z"/></svg><span class="link-name">Discord</span> <span class="link-handle">1494742788871295157</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://steamcommunity.com/id/Gab7564/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 2h10v1h-10zM0 3h2v1h-2zM3 3h6v1h-6zM10 3h2v1h-2zM0 4h1v1h-1zM4 4h4v1h-4zM9 4h1v1h-1zM11 4h1v1h-1zM0 5h2v1h-2zM3 5h6v1h-6zM10 5h2v1h-2zM0 6h12v1h-12zM0 7h4v1h-4zM8 7h4v1h-4zM0 8h3v1h-3zM9 8h3v1h-3zM1 9h1v1h-1zM10 9h1v1h-1z"/></svg><span class="link-name">Steam</span> <span class="link-handle">Gab7564</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.instagram.com/gaab7564" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h4v1h-4zM1 2h10v1h-10zM1 3h7v1h-7zM10 3h1v1h-1zM1 4h3v1h-3zM8 4h3v1h-3zM1 5h2v3h-2zM5 5h2v1h-2zM9 5h2v3h-2zM4 6h4v1h-4zM5 7h2v1h-2zM1 8h3v1h-3zM8 8h3v1h-3zM1 9h10v2h-10z"/></svg><span class="link-name">Instagram</span> <span class="link-handle">gaab7564</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+      </ul>
+      <div class="mail">
+        <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1h10v1h-10zM0 2h1v1h-1zM2 2h8v1h-8zM11 2h1v1h-1zM0 3h2v1h-2zM3 3h6v1h-6zM10 3h2v1h-2zM0 4h3v1h-3zM4 4h4v1h-4zM9 4h3v1h-3zM0 5h4v1h-4zM5 5h2v1h-2zM8 5h4v1h-4zM0 6h5v1h-5zM7 6h5v1h-5zM0 7h12v3h-12zM1 10h10v1h-10z"/></svg>
+        <p><span class="link-name">Email</span> <a id="address" href="mailto:gaab7564@proton.me">gaab7564@proton.me</a></p>
+        <!-- js/main.js shows this button, because it cannot work without JavaScript. -->
+        <button class="button" type="button" id="copy" data-copy="gaab7564@proton.me" hidden><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0h7v1h-7zM1 1h1v6h-1zM7 1h1v2h-1zM4 3h7v4h-7zM1 7h4v1h-4zM6 7h5v1h-5zM4 8h7v4h-7z"/></svg><span><span id="copy-label">Copy</span><span class="visually-hidden"> email address</span></span></button>
+        <p class="visually-hidden" id="copy-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <details class="credits">
+        <summary>[ credits ]</summary>
+        <p>Avatar: Talia Yang, from Cyberpunk: Edgerunners 2, by CD PROJEKT RED and TRIGGER. All rights belong to their respective owners. This is an unofficial website, not approved or endorsed by them.</p>
+        <p>This website is vibe-coded with Claude Code.</p>
+      </details>
+    </div>
+  </footer>
+
+</body>
+</html>

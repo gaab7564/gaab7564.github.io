@@ -1,0 +1,10 @@
+The fonts in this folder are the bitmap fonts 6x13, 9x15, 9x15B and 10x20 of the "misc-fixed" family of the
+X Window System, in the version with Unicode characters maintained by Markus Kuhn:
+https://www.cl.cam.ac.uk/~mgk25/ucs-fonts.html
+
+They are in the public domain. The original files say:
+
+    Public domain font. Share and enjoy.
+
+Changes: the pixels were turned into outlines, only the characters of basic Latin and a few punctuation marks
+were kept, and the result was saved in the WOFF format. These files are in the public domain too.
