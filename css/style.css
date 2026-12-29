@@ -332,21 +332,29 @@ h2::after {
   background: repeating-linear-gradient(90deg, var(--dusk) 0 10px, transparent 10px 16px);
 }
 
-/* Each interest is a signal that stays below the threshold. One tile draws the lines of a whole row. */
+/*
+ * Each interest is a signal that stays below the threshold. One tile draws the lines of a whole row.
+ * From the top, a row has the threshold (4px), a space (10px) and the boxes (240px); the next row comes after
+ * another 10px. The threshold has its own space, so no box is over it.
+ */
 .interests {
-  --row: 248px;
+  --space: 10px;
+  --row: 254px;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   grid-auto-rows: var(--row);
+  row-gap: var(--space);
+  padding: 4px 0;
   border: 8px solid;
   border-image: var(--frame-moss) 24 / 24px;
-  background: url("/img/spectrum.png") 0 0 / 192px var(--row) var(--ink) padding-box;
+  background: url("/img/spectrum.png") 0 0 / 192px calc(var(--row) + var(--space)) content-box padding-box var(--ink);
   image-rendering: pixelated;
 }
 
 .interests li {
   display: grid;
-  background: url("/img/signal.png") 50% 116px / 320px 68px no-repeat;
+  padding-top: calc(4px + var(--space));
+  background: url("/img/signal.png") 50% 126px / 320px 68px no-repeat;
 }
 
 /* With two columns, the last of an odd number of interests takes the whole row. */
@@ -359,7 +367,7 @@ h2::after {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 32px 4px 0;
+  padding: 28px 4px 0;
   color: var(--glow);
   font: var(--body);
   line-height: 26px;
@@ -372,10 +380,10 @@ h2::after {
 
 /*
  * The interests that open a pop-up have a frame and a plus sign, like something to press.
- * The lines of the row go through the "open" frames, which are not filled.
+ * The noise floor of the row goes through the "open" frames, which are not filled.
  */
 button.interest {
-  margin: 4px;
+  margin: 0 4px;
   padding: 20px 0 0;
   border: 8px solid;
   border-image: var(--frame-dusk-open) 24 / 24px;
